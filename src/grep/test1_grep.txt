@@ -1,0 +1,7 @@
+Hello, World!
+hello, world!
+12345 grep testing
+UnIqUeStRiNg
+Empty lines below
+
+End of file1.
